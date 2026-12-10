@@ -1,3 +1,8 @@
+/**
+ * AAYUSH_ACHARYA_OS — Shared Ecosystem Topbar & Cmd+K Command Palette
+ * Renders the unified OS node switcher (for subdomains) and glassmorphic
+ * Spotlight-style launcher (Cmd/Ctrl+K) across aayush.com.au properties.
+ */
 (function () {
   if (window.__aayushOsShellLoaded) return;
   window.__aayushOsShellLoaded = true;

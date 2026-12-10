@@ -1,61 +1,32 @@
-# MUJ Online BCA Knowledge Base (2026–2029) 🎓
+# BCA Study Portal (`uni.aayush.com.au`)
 
-Personal academic portal for my Bachelor of Computer Applications at Manipal University Jaipur (Online). Interactive study modules, notes, and exam resources — built and maintained as I progress through the program.
+[![Live Site](https://img.shields.io/badge/Live_Site-uni.aayush.com.au-22C55E?style=for-the-badge)](https://uni.aayush.com.au)
+[![Part of](https://img.shields.io/badge/Ecosystem-AAYUSH__ACHARYA__OS-adc6ff?style=for-the-badge)](https://aayush.com.au)
 
-### 🌐 Live Portal
-**[https://hi-its-aayush.github.io/bca-2026-2029/](https://hi-its-aayush.github.io/bca-2026-2029/)**
+Personal academic portal for my Bachelor of Computer Applications (2026–2029) at Manipal University Jaipur (Online). Converts university coursework into interactive, web-based study modules, code examples, practice quizzes, and exam prep.
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
-```
+```text
 bca-2026-2029/
+├── index.html          # Main BCA portal & semester overview
 ├── assets/
-│   └── style.css               ← Shared stylesheet for all pages
-├── index.html                  ← Main portal (all semesters)
-├── Semester 1/
-│   ├── C Programming/
-│   ├── Environmental Science/
-│   ├── Technical Communication/
-│   ├── Fundamentals of Mathematics/
-│   ├── Foundation of Computer Systems/
-│   └── Introduction to Web Programming/
-├── Semester 2/ → 6/            ← Coming as studies progress
-└── README.md
+│   ├── style.css       # Shared AAYUSH_ACHARYA_OS stylesheet
+│   └── os-shell.js     # Shared OS topbar & Cmd+K command palette
+├── Semester 1/         # Interactive subject portals & course resources
+├── Semester 2/         # Planned semester modules
+├── Semester 3/
+├── Semester 4/
+├── Semester 5/
+├── Semester 6/
+├── favicon.ico / .svg / -32.png
+└── CNAME               # Custom domain → uni.aayush.com.au
 ```
 
-Each subject folder contains a `webpage/index.html` — a self-contained interactive study module with units, quizzes, code examples, and exam prep.
-
 ---
 
-## 📚 Current Status
+## Contact
 
-### Semester 1 — Active
-| Code | Subject | Status |
-|------|---------|--------|
-| DCA1102 | C Programming | ✅ Complete |
-| DCA1107 | Environmental Science | ✅ Complete |
-| DCA1106 | Technical Communication | ✅ Complete |
-| DCA1105 | Fundamentals of Mathematics | ✅ Complete |
-| DCA1104 | Fundamentals of Computers & Digital Systems | ✅ Complete |
-| DCA1103 | Introduction to Web Programming | ✅ Complete |
-
-### Semesters 2–6 — Planned
-Modules will be added semester by semester as coursework progresses (2026–2029).
-
----
-
-## 🛠️ Built With
-
-- **HTML5 & CSS3** — Shared stylesheet (`assets/style.css`) across all pages
-- **Vanilla JavaScript** — Quizzes, progress tracking, sidebar navigation, modals
-- **GitHub Pages** — Hosting the live portal
-- **Google Fonts** — Syne, JetBrains Mono, Inter
-
-
----
-
-*Built by **Aayush Acharya** — modules appear here as studies advance.* 🚀
-© 2026 Aayush Acharya. All rights reserved. 
-Content may not be reproduced without permission.
+**aayush.acharya@outlook.com.au** · [aayush.com.au](https://aayush.com.au)
