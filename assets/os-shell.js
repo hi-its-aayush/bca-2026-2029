@@ -16,7 +16,7 @@
     { id: 'KB', label: 'KB', title: 'IT Knowledge Base', sub: '153 L1/L2 troubleshooting articles', url: 'https://kb.aayush.com.au', group: 'OS Nodes' },
     { id: 'UNI', label: 'Uni', title: 'BCA Study Portal', sub: 'MUJ coursework 2026–2029', url: 'https://uni.aayush.com.au', group: 'OS Nodes' },
     { id: 'JOB_PREP', label: 'Job-Prep', title: 'IT Interview Prep', sub: 'Technical revision & commands', url: 'https://job-prep.aayush.com.au', group: 'OS Nodes' },
-    { id: 'AWS', label: 'AWS', title: 'Aayush Web Services', sub: 'Sydney local business web studio', url: 'https://aws.aayush.com.au', group: 'OS Nodes' },
+    { id: 'AWS', label: 'ACWS', title: 'Aayush Cloud and Web Services', sub: 'Sydney local business web studio', url: 'https://acws.com.au', group: 'OS Nodes' },
   ];
 
   const ITEMS = [
