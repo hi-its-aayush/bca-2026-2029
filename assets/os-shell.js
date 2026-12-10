@@ -57,10 +57,10 @@
     },
     {
       group: 'Quick Actions',
-      title: 'Copy Email (aayush@aayush.com.au)',
+      title: 'Copy Email (aayush.acharya@outlook.com.au)',
       sub: 'Copy portfolio contact email to clipboard',
       badge: 'COPY',
-      copy: 'aayush@aayush.com.au',
+      copy: 'aayush.acharya@outlook.com.au',
     },
     {
       group: 'Quick Actions',
